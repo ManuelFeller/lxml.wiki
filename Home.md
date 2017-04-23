@@ -1,7 +1,7 @@
 # Welcome to the Language XML wiki!
 
 **Currently my time is limited, so I am not sure when I have some to update this.**
-**Right now it is just containing the old infomration page from codeplex**
+**Right now it is just containing the old information page from codeplex**
 
 ## Project Description
 
